@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+:root {
+  --font-mono: 'Roboto Mono', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 18px;
+  line-height: 32px;
+
+  background: rgb(0, 0, 0);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1{
+  font-size: 2rem;
+  color: white;
+  font-weight: bold;
+}
+h2{
+  font-size: 1.3rem;
+  color: white;
+  font-weight: bold;
+}
